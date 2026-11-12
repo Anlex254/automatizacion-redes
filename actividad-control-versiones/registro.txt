@@ -1,0 +1,13 @@
+
+ACTIVIDAD: SISTEMA DE CONTROL DE VERSIONES
+
+Versión 1
+El control de versiones permite registrar los cambios realizados
+en los archivos de un proyecto de software.
+
+Equipo: 5
+Integrantes:
+- Angel Guadalupe Flores Cuellar
+- Coral Guadalupe García Camacho
+- Yatana Alexandra Nieto
+- Paola Berenice Vega Montemayor
