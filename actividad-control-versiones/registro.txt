@@ -11,3 +11,7 @@ Integrantes:
 - Coral Guadalupe García Camacho
 - Yatana Alexandra Nieto
 - Paola Berenice Vega Montemayor
+
+Versión 2
+Git permite conservar un historial de cambios y recuperar
+versiones anteriores de los archivos.
