@@ -235,3 +235,13 @@ En esta práctica investigamos diferentes recursos de documentación y comunidad
 También organizamos una base de información con recursos que nos pueden servir para buscar soluciones cuando tengamos dudas o problemas durante las siguientes prácticas.
 
 **Próximo paso:** Continuar trabajando con Python y utilizar los recursos investigados como apoyo para resolver los problemas que puedan presentarse durante el desarrollo del proyecto.
+
+### Práctica 5 - Primer script en Python para la automatización de redes
+
+**Estado:** Completada.
+
+En esta práctica implementamos nuestro primer script de automatización en Python (`src/automatizacion_telnet.py`) utilizando la librería `telnetlib` desde el contenedor Network Automation Container (NAC) en GNS3.
+
+El programa se conecta de forma remota vía Telnet al router `R1` (Cisco IOSv) para configurar automáticamente interfaces Loopback (`Loopback0` y `Loopback1`) y habilitar el protocolo de enrutamiento dinámico OSPF.
+
+**Próximo paso:** Desarrollar múltiples scripts en Python para automatizar la configuración de distintas topologías de red (dos routers, redes LAN e interconexión de subredes).
