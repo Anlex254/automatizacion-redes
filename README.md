@@ -245,3 +245,15 @@ En esta práctica implementamos nuestro primer script de automatización en Pyth
 El programa se conecta de forma remota vía Telnet al router `R1` (Cisco IOSv) para configurar automáticamente interfaces Loopback (`Loopback0` y `Loopback1`) y habilitar el protocolo de enrutamiento dinámico OSPF.
 
 **Próximo paso:** Desarrollar múltiples scripts en Python para automatizar la configuración de distintas topologías de red (dos routers, redes LAN e interconexión de subredes).
+
+Práctica 6 - Más scripts en Python para la automatización de redes
+
+**Estado:** Completada.
+
+En esta práctica desarrollamos y validamos tres scripts independientes en Python (`src/practica_06/`) utilizando `telnetlib` y `getpass` desde el contenedor *Network Automation Container (NAC)* en GNS3 para automatizar distintas topologías de red:
+
+- **Topología 1 (`topologia_1_routers.py`):** Comunicación punto a punto entre dos routers (`R1-CORE` y `R2`), configurando direccionamiento IP y verificando interfaces activas.
+- **Topología 2 (`topologia_2_lan.py`):** Aprovisionamiento de una red LAN (`R1-LAN`), configurando la puerta de enlace (*gateway*) para el segmento local y validando la interfaz.
+- **Topología 3 (`topologia_3_dos_redes.py`):** Interconexión de dos segmentos LAN independientes en un mismo enrutador (`R1-MULTILAN`) y verificación de rutas directamente conectadas.
+
+La documentación completa y las evidencias de ejecución se encuentran organizadas en `docs/practica-06/`.
