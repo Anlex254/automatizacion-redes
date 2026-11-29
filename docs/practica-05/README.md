@@ -1,14 +1,5 @@
 # Práctica 05: Primer script en Python para la automatización de redes
 
-**Equipo:** 5  
-**Integrantes:**
-- Angel Guadalupe Flores Cuellar
-- Coral Guadalupe García Camacho
-- Yatana Alexandra Nieto
-- Paola Berenice Vega Montemayor
-
----
-
 ## 1. Objetivo
 Implementar un script en Python utilizando la librería `telnetlib` desde el contenedor *Network Automation Container (NAC)* en GNS3 para conectarse de forma remota a un router Cisco IOSv y automatizar la configuración de interfaces *Loopback* y el protocolo de enrutamiento dinámico OSPF.
 
@@ -66,7 +57,14 @@ La topología armada en GNS3 consta de un **Network Automation Container (NAC)**
 
 ## 8. Conclusiones individuales
 
-* **Angel Guadalupe Flores Cuellar:** Dar el paso de solo representar dispositivos como diccionarios o listas en Python (como en las prácticas anteriores) a enviar comandos reales mediante telnetlib me permitió comprender cómo el código puede interactuar directamente con el sistema operativo de un router Cisco. Esta transición demuestra que la programación deja de ser solo un modelo teórico para convertirse en una herramienta real que agiliza configuraciones complejas como OSPF sin errores manuales.
-* **Coral Guadalupe García Camacho:** En las prácticas previas organizábamos los datos de la red localmente, pero al integrar el Network Automation Container en GNS3 logramos llevar esa información hacia un dispositivo virtualizado en tiempo real. Configurar la red de administración y ejecutar el script por Telnet me ayudó a entender cómo se comunican los entornos de desarrollo con la infraestructura física o virtual para automatizar tareas repetitivas.
-* **Yatana Alexandra Nieto:** Pasar de estructurar datos de equipos de red en archivos locales a aplicar cambios verificables en un router Cisco marca una diferencia clave en la administración moderna de redes. Con este ejercicio comprendí que automatizar la creación de interfaces Loopback y protocolos de enrutamiento no solo ahorra tiempo, sino que también exige buenas prácticas de seguridad, como ocultar credenciales con getpass. 
-* **Paola Berenice Vega Montemayor:** Esta práctica consolidó la transición entre modelar dispositivos en Python y ejecutar infraestructura como código sobre un router real en GNS3. Al validar con show ip interface brief y show ip protocols que nuestros comandos modificaron la configuración de R1 de forma remota, quedó claro el impacto práctico que tiene la automatización para estandarizar redes completas.
+### Angel Guadalupe Flores Cuellar
+Dar el paso de solo representar dispositivos como diccionarios o listas en Python (como en las prácticas anteriores) a enviar comandos reales mediante telnetlib me permitió comprender cómo el código puede interactuar directamente con el sistema operativo de un router Cisco. Esta transición demuestra que la programación deja de ser solo un modelo teórico para convertirse en una herramienta real que agiliza configuraciones complejas como OSPF sin errores manuales.
+
+### Coral Guadalupe Garcia Camacho
+En las prácticas previas organizábamos los datos de la red localmente, pero al integrar el Network Automation Container en GNS3 logramos llevar esa información hacia un dispositivo virtualizado en tiempo real. Configurar la red de administración y ejecutar el script por Telnet me ayudó a entender cómo se comunican los entornos de desarrollo con la infraestructura física o virtual para automatizar tareas repetitivas.
+
+### Yatana Alexandra Nieto
+Pasar de estructurar datos de equipos de red en archivos locales a aplicar cambios verificables en un router Cisco marca una diferencia clave en la administración moderna de redes. Con este ejercicio comprendí que automatizar la creación de interfaces Loopback y protocolos de enrutamiento no solo ahorra tiempo, sino que también exige buenas prácticas de seguridad, como ocultar credenciales con getpass. 
+
+### Paola Berenice Vega Montemayor
+Esta práctica consolidó la transición entre modelar dispositivos en Python y ejecutar infraestructura como código sobre un router real en GNS3. Al validar con show ip interface brief y show ip protocols que nuestros comandos modificaron la configuración de R1 de forma remota, quedó claro el impacto práctico que tiene la automatización para estandarizar redes completas.
