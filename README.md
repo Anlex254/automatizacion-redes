@@ -246,7 +246,7 @@ El programa se conecta de forma remota vía Telnet al router `R1` (Cisco IOSv) p
 
 **Próximo paso:** Desarrollar múltiples scripts en Python para automatizar la configuración de distintas topologías de red (dos routers, redes LAN e interconexión de subredes).
 
-Práctica 6 - Más scripts en Python para la automatización de redes
+### Práctica 6 - Más scripts en Python para la automatización de redes
 
 **Estado:** Completada.
 
