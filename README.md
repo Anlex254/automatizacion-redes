@@ -211,9 +211,6 @@ Infraestructura construida:
 - Protocolo OSPF.
 - Verificación de tablas de enrutamiento.
 
-Próximo paso:
-Desarrollo de scripts y herramientas para automatizar tareas sobre la infraestructura de red.
-
 ### Práctica 3
 Primer programa de Python para representar información de dispositivos.
 
@@ -223,9 +220,6 @@ Se desarrolló un programa en Python capaz de representar y mostrar información
 
 El programa utiliza listas, diccionarios, ciclos, estructuras condicionales y funciones para organizar y procesar la información de R1, R2 y S1.
 
-Próximo paso:
-Desarrollar programas que permitan procesar y automatizar información relacionada con la infraestructura de red.
-
 ### Práctica 4 - Exploración de comunidades, documentación y recursos de colaboración
 
 **Estado:** Completada.
@@ -233,8 +227,6 @@ Desarrollar programas que permitan procesar y automatizar información relaciona
 En esta práctica investigamos diferentes recursos de documentación y comunidades relacionados con Python, GNS3 y la automatización de redes.
 
 También organizamos una base de información con recursos que nos pueden servir para buscar soluciones cuando tengamos dudas o problemas durante las siguientes prácticas.
-
-**Próximo paso:** Continuar trabajando con Python y utilizar los recursos investigados como apoyo para resolver los problemas que puedan presentarse durante el desarrollo del proyecto.
 
 ### Práctica 5 - Primer script en Python para la automatización de redes
 
@@ -257,3 +249,22 @@ En esta práctica desarrollamos y validamos tres scripts independientes en Pytho
 - **Topología 3 (`topologia_3_dos_redes.py`):** Interconexión de dos segmentos LAN independientes en un mismo enrutador (`R1-MULTILAN`) y verificación de rutas directamente conectadas.
 
 La documentación completa y las evidencias de ejecución se encuentran organizadas en `docs/practica-06/`.
+
+## Práctica 7 y 8 - Gestión de datos, API REST y pruebas unitarias
+
+Estado: Completada.
+
+En esta práctica desarrollamos el módulo de gestión de datos en Python (`src/gestion_datos.py`), estructuramos el inventario de dispositivos de red en formato JSON (`data/dispositivos.json`), implementamos pruebas unitarias automatizadas con `unittest` (`tests/test_gestion_datos.py`) y diseñamos los endpoints de una API REST.
+
+Actividades realizadas:
+
+* **Inventario estructurado (`data/dispositivos.json`):** Almacenamiento de los dispositivos de nuestra red (`R1`, `R1-CORE`, `R1-LAN`, `R1-MULTILAN` y `Switch1`) con sus atributos principales.
+* **Módulo de gestión (`src/gestion_datos.py`):** Implementación de las funciones `cargar_dispositivos()`, `buscar_dispositivo()` y `validar_dispositivo()`.
+* **Pruebas unitarias (`tests/test_gestion_datos.py`):** Creación y ejecución de 8 casos de prueba (5 base y 3 adicionales) validando carga, consulta y manejo de datos inválidos.
+* **Documentación y diseño REST (`docs/practica-07/README.md`):** Comparación de formatos (JSON, YAML y XML), investigación de fundamentos HTTP/REST y diseño de los endpoints `/api/dispositivos`.
+
+Comando de ejecución de pruebas:
+
+```bash
+python -m unittest discover -s tests -v
+```
