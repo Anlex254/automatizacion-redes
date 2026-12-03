@@ -268,3 +268,23 @@ Comando de ejecución de pruebas:
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+### Práctica 9 y 10 - Desarrollo de una API REST con Flask para la gestión de dispositivos de red
+
+**Estado:** Completada.
+
+En esta práctica implementamos una API RESTful funcional en Python utilizando el microframework **Flask** (`src/api/app.py`) para administrar el inventario de dispositivos de red mediante operaciones CRUD completas (`GET`, `POST`, `PUT` y `DELETE`), garantizando la persistencia directa en `data/dispositivos.json`.
+
+Actividades realizadas:
+
+* **Entorno y dependencias (`requirements.txt`):** Activación del entorno virtual `.venv`, instalación de Flask y actualización de dependencias del proyecto.
+* **API RESTful (`src/api/app.py`):** Implementación de los endpoints `/`, `/api/dispositivos` y `/api/dispositivos/<id>` con validación de campos obligatorios y códigos de respuesta HTTP (`200`, `201`, `400`, `404`).
+* **Pruebas CRUD y persistencia (`data/dispositivos.json`):** Validación de consultas en navegador y operaciones `POST`, `PUT` y `DELETE` vía `curl`, comprobando que los cambios se conservan en disco tras reiniciar el servidor.
+* **Pruebas unitarias (`tests/test_gestion_datos.py`):** Ejecución de la suite existente con `unittest`, confirmando que todas las funciones de lectura, búsqueda y validación mantienen su funcionamiento (`OK`).
+* **Documentación y evidencias (`docs/practica-08/`):** Documentación técnica de los endpoints y ejemplos en [`docs/practica-08/README.md`](docs/practica-08/README.md) junto con sus evidencias de ejecución en [`docs/practica-08/evidencias/`](docs/practica-08/evidencias/).
+
+Comando de ejecución de la API:
+
+```bash
+python src/api/app.py
+```
