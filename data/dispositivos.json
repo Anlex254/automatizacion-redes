@@ -1,42 +1,42 @@
 [
-  {
-    "id": 1,
-    "nombre": "R1",
-    "tipo": "Router",
-    "ip": "192.168.37.19",
-    "estado": "Activo",
-    "ubicacion": "Practica 05 - OSPF"
-  },
-  {
-    "id": 2,
-    "nombre": "R1-CORE",
-    "tipo": "Router",
-    "ip": "10.0.0.1",
-    "estado": "Activo",
-    "ubicacion": "Practica 06 - Topologia 1"
-  },
-  {
-    "id": 3,
-    "nombre": "R1-LAN",
-    "tipo": "Router",
-    "ip": "192.168.10.1",
-    "estado": "Activo",
-    "ubicacion": "Practica 06 - Topologia 2"
-  },
-  {
-    "id": 4,
-    "nombre": "R1-MULTILAN",
-    "tipo": "Router",
-    "ip": "192.168.20.1",
-    "estado": "Activo",
-    "ubicacion": "Practica 06 - Topologia 3"
-  },
-  {
-    "id": 5,
-    "nombre": "Switch1",
-    "tipo": "Switch",
-    "ip": "192.168.37.1",
-    "estado": "Inactivo",
-    "ubicacion": "Practica 06 - Distribucion"
-  }
+    {
+        "id": 1,
+        "nombre": "R1",
+        "tipo": "Router",
+        "ip": "192.168.37.19",
+        "estado": "Activo",
+        "ubicacion": "Practica 05 - OSPF"
+    },
+    {
+        "id": 2,
+        "nombre": "R1-CORE",
+        "tipo": "Router",
+        "ip": "10.0.0.1",
+        "estado": "Activo",
+        "ubicacion": "Practica 06 - Topologia 1"
+    },
+    {
+        "id": 3,
+        "nombre": "R1-LAN",
+        "tipo": "Router",
+        "ip": "192.168.10.1",
+        "estado": "Activo",
+        "ubicacion": "Practica 06 - Topologia 2"
+    },
+    {
+        "id": 4,
+        "nombre": "R1-MULTILAN",
+        "tipo": "Router",
+        "ip": "192.168.20.1",
+        "estado": "Activo",
+        "ubicacion": "Practica 06 - Topologia 3"
+    },
+    {
+        "id": 5,
+        "nombre": "Switch1",
+        "tipo": "Switch",
+        "ip": "192.168.37.1",
+        "estado": "Inactivo",
+        "ubicacion": "Practica 06 - Distribucion"
+    }
 ]
