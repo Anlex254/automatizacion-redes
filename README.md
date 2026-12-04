@@ -288,3 +288,22 @@ Comando de ejecución de la API:
 ```bash
 python src/api/app.py
 ```
+
+### Práctica 11 y 12 – Pruebas, validación y presentación del sistema de automatización
+
+**Estado:** Completada.
+
+En esta práctica final se realizó la validación integral del sistema de automatización mediante **Postman**, verificando tanto las operaciones CRUD completas como el manejo controlado de errores HTTP en nuestra API REST desarrollada con **Flask** (`src/api/app.py`).
+
+Actividades realizadas:
+
+* **Colección de pruebas en Postman (`Proyecto Integrador - Automatización de Redes`):** Ejecución y documentación de 9 casos de prueba (5 operaciones CRUD exitosas y 4 escenarios de error controlado).
+* **Mejora y manejo de errores en la API (`src/api/app.py`):** Implementación de respuestas estandarizadas en formato **JSON** y códigos de estado HTTP adecuados: `404 Not Found` para dispositivos inexistentes, `400 Bad Request` para datos incompletos o JSON mal formado, y `405 Method Not Allowed` mediante `@app.errorhandler(405)` para métodos HTTP no soportados.
+* **Revisión integral del repositorio:** Verificación de la estructura modular (`data/`, `src/`, `tests/`, `docs/`), portabilidad mediante rutas relativas (`pathlib`) y ejecución de las 8 pruebas unitarias con `unittest`.
+* **Evidencias y documentación (`docs/practica-09/`):** Almacenamiento de las capturas de validación de Postman y actualización de la documentación final del proyecto.
+
+Comando de ejecución de la API:
+
+```bash
+.venv\Scripts\python.exe src/api/app.py
+```
